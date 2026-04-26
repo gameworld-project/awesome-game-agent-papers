@@ -1,6 +1,6 @@
 # Awesome Game Agent Papers
 
-![Awesome Game Agents banner](awesome_game_agent_banner.png)
+![Awesome Game Agents banner](assets/awesome_game_agent_banner.png)
 
 Curated paper list for game agent research, including:
 
