@@ -43,6 +43,7 @@ Curated paper list for game agent research, including:
 ## Benchmarks and Evaluation
 
 - [26.04] GameWorld: Towards Standardized and Verifiable Evaluation of Multimodal Game Agents [\[Paper\]](https://arxiv.org/abs/2604.07429) [\[Code\]](https://github.com/gameworld-project/gameworld) [\[Website\]](https://gameworld-project.github.io/)
+- [26.03] GameplayQA: A Benchmarking Framework for Decision-Dense POV-Synced Multi-Video Understanding of 3D Virtual Agents [\[Paper\]](https://arxiv.org/abs/2603.24329) [\[Code\]](https://github.com/HATS-ICT/GameplayQA) [\[Website\]](https://hats-ict.github.io/gameplayqa/)
 - [25.09] FlashAdventure: A Benchmark for GUI Agents Solving Full Story Arcs in Diverse Adventure Games [\[Paper\]](https://arxiv.org/abs/2509.01052) [\[Code\]](https://github.com/ahnjaewoo/FlashAdventure) [\[Website\]](https://ahnjaewoo.github.io/flashadventure/)
 - [25.06] Orak: A Foundational Benchmark for Training and Evaluating LLM Agents on Diverse Video Games [\[Paper\]](https://arxiv.org/abs/2506.03610) [\[Code\]](https://github.com/krafton-ai/Orak) [\[Website\]](https://krafton-ai.github.io/orak-leaderboard/)
 - [25.05] lmgame-Bench: How Good are LLMs at Playing Games? [\[Paper\]](https://arxiv.org/abs/2505.15146) [\[Code\]](https://github.com/lmgame-org/GamingAgent)
@@ -56,6 +57,7 @@ Curated paper list for game agent research, including:
 
 ## Environments and Datasets
 
+- [25.09] A Data-Driven Discretized CS:GO Simulation Environment to Facilitate Strategic Multi-Agent Planning Research [\[Paper\]](https://arxiv.org/abs/2509.06355) [\[Code\]](https://github.com/HATS-ICT/decoy)
 - [22.06] MineDojo: Building Open-Ended Embodied Agents with Internet-Scale Knowledge [\[Paper\]](https://arxiv.org/abs/2206.08853) [\[Code\]](https://github.com/MineDojo/MineDojo) [\[Website\]](https://minedojo.org/)
 - [20.10] ALFWorld: Aligning Text and Embodied Environments for Interactive Learning [\[Paper\]](https://arxiv.org/abs/2010.03768) [\[Code\]](https://github.com/alfworld/alfworld) [\[Website\]](https://alfworld.github.io/)
 
